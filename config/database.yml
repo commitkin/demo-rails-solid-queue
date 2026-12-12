@@ -1,0 +1,5 @@
+test:
+  adapter: sqlite3
+  database: <%= File.join(ENV.fetch("DEMO_TMP"), "queue.sqlite3") %>
+  timeout: 5000
+

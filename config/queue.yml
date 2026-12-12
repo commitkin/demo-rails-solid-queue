@@ -1,0 +1,10 @@
+test:
+  dispatchers:
+    - polling_interval: 0.1
+      batch_size: 50
+  workers:
+    - queues: "*"
+      threads: 1
+      processes: 1
+      polling_interval: 0.1
+
