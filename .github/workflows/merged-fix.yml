@@ -1,0 +1,21 @@
+name: Merged Puma fix control
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run the same downstream test with the merged Puma fix
+        run: |
+          docker run --rm -v "$PWD:/consumer:ro" ruby:4.0.7-bookworm@sha256:186f8ecc2838cbce9a79a46df1177e37d450b097712466fb8b886cd9623163a6 sh -ec '
+            cp -R /consumer /work
+            cd /work
+            gem install bundler -v 4.0.23 --no-document
+            bundle install
+            sh replay/control.sh'
+
