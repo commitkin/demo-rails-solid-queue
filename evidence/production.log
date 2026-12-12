@@ -1,0 +1,153 @@
+COMMITKIN_BUNDLE {"installed":"1eab519a655c7ccb1e10766dd54300b5d447bdb0386e612d3abe4cf1108e23ae","dependencies":"c743dfc9aca7e0b4412937dc24e0006911d77ecefbbb4862dbe75bbe18dc97f0","artifact":"1eab519a655c7ccb1e10766dd54300b5d447bdb0386e612d3abe4cf1108e23ae"}
+COMMITKIN_TEST_START
+Run options: --seed 28634
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/commitkin-gem-20261212-1-b37jog/gems/puma-8.0.2
+PUMA_PAYLOAD files=96 sha256=0412cb446cde399a1173a8aff70d86fa52da002a64689e2a3137963e39bf87fa
+SOURCE lib/puma/launcher.rb 9daa83bf42c106dcfeaa4e26883b83a5587f466162a06c35d7b866a016e836c4
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=61ab8dd9-9f29-4869-b803-ca49cf12f9f1 master=128 supervisor=152 job_worker=162
+Command stop sent success
+ 
+STOP elapsed=0.337s exit=0 after_stopped=True remaining={}
+[128] Puma starting in cluster mode...
+[128] * Puma version: 8.0.2 ("Into the Arena")
+[128] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux]
+[128] *  Min threads: 1
+[128] *  Max threads: 1
+[128] *  Environment: test
+[128] *   Master PID: 128
+[128] *      Workers: 2
+[128] *     Restarts: (✔) hot (✖) phased (✖) refork
+[128] * Preloading application
+[128] * Listening on http://127.0.0.1:38369
+[128] Use Ctrl-C to stop
+[128] * Starting control server on unix:///tmp/sq-uiqm0tpv/control.sock
+[128] - Worker 0 (PID: 134) booted in 0.0s, phase: 0
+[128] - Worker 1 (PID: 139) booted in 0.0s, phase: 0
+[128] - Gracefully shutting down workers...
+[128] Stopping Solid Queue...
+[128] === puma shutdown: 2026-12-12 01:22:02 +0000 ===
+[128] - Goodbye!
+
+SHUTDOWN_RESULT=clean
+.
+
+Finished in 3.369474s, 0.2968 runs/s, 0.2968 assertions/s.
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips
+
+COMMITKIN_BUNDLE {"installed":"d391658e084123d7f3b55482883ad208f865f82dfbf5f98536c25ce740252dc4","dependencies":"c743dfc9aca7e0b4412937dc24e0006911d77ecefbbb4862dbe75bbe18dc97f0","artifact":"d391658e084123d7f3b55482883ad208f865f82dfbf5f98536c25ce740252dc4"}
+COMMITKIN_TEST_START
+Run options: --seed 58171
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/commitkin-gem-20261212-1-gb87yv/gems/puma-8.0.2
+PUMA_PAYLOAD files=96 sha256=e35cb7590677ca1561c333151758ccd57e5b2311bbca93f293272e1aebba377c
+SOURCE lib/puma/launcher.rb 70bb2bcc0c362501fe447302bf57b588b8222e758058019998e04bf9791967c7
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=821c2087-1c30-4ff7-aa58-4f04dbe00cd2 master=128 supervisor=152 job_worker=162
+Command stop sent success
+ 
+STOP elapsed=10.048s exit=None after_stopped=False remaining={128: (121, 'puma 8.0.2 (tcp://127.0.0.1:0) [work]'), 152: (128, 'solid-queue-fork-supervisor(1.7.2): supervising 158, 162'), 158: (152, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds'), 162: (152, 'solid-queue-worker(1.7.2): waiting for jobs in *')}
+[128] Puma starting in cluster mode...
+[128] * Puma version: 8.0.2 ("Into the Arena")
+[128] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux]
+[128] *  Min threads: 1
+[128] *  Max threads: 1
+[128] *  Environment: test
+[128] *   Master PID: 128
+[128] *      Workers: 2
+[128] *     Restarts: (✔) hot (✖) phased (✖) refork
+[128] * Preloading application
+[128] * Listening on http://127.0.0.1:38703
+[128] Use Ctrl-C to stop
+[128] * Starting control server on unix:///tmp/sq-fnuuzui9/control.sock
+[128] - Worker 0 (PID: 134) booted in 0.0s, phase: 0
+[128] - Worker 1 (PID: 139) booted in 0.0s, phase: 0
+[128] - Gracefully shutting down workers...
+[128] === puma shutdown: 2026-12-12 01:22:22 +0000 ===
+[128] - Goodbye!
+[128] - Gracefully shutting down workers...
+[128] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:23]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+bin/rails test test/shutdown_test.rb:8
+
+
+
+Finished in 13.265948s, 0.0754 runs/s, 0.0754 assertions/s.
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+
+COMMITKIN_BUNDLE {"installed":"d391658e084123d7f3b55482883ad208f865f82dfbf5f98536c25ce740252dc4","dependencies":"c743dfc9aca7e0b4412937dc24e0006911d77ecefbbb4862dbe75bbe18dc97f0","artifact":"d391658e084123d7f3b55482883ad208f865f82dfbf5f98536c25ce740252dc4"}
+COMMITKIN_TEST_START
+Run options: --seed 50789
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/commitkin-gem-20261212-1-l2fsu0/gems/puma-8.0.2
+PUMA_PAYLOAD files=96 sha256=e35cb7590677ca1561c333151758ccd57e5b2311bbca93f293272e1aebba377c
+SOURCE lib/puma/launcher.rb 70bb2bcc0c362501fe447302bf57b588b8222e758058019998e04bf9791967c7
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=83473f85-1dd4-41b2-84bc-524aad3359c4 master=128 supervisor=152 job_worker=162
+Command stop sent success
+ 
+STOP elapsed=10.050s exit=None after_stopped=False remaining={128: (121, 'puma 8.0.2 (tcp://127.0.0.1:0) [work]'), 152: (128, 'solid-queue-fork-supervisor(1.7.2): supervising 158, 162'), 158: (152, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds'), 162: (152, 'solid-queue-worker(1.7.2): waiting for jobs in *')}
+[128] Puma starting in cluster mode...
+[128] * Puma version: 8.0.2 ("Into the Arena")
+[128] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [x86_64-linux]
+[128] *  Min threads: 1
+[128] *  Max threads: 1
+[128] *  Environment: test
+[128] *   Master PID: 128
+[128] *      Workers: 2
+[128] *     Restarts: (✔) hot (✖) phased (✖) refork
+[128] * Preloading application
+[128] * Listening on http://127.0.0.1:35973
+[128] Use Ctrl-C to stop
+[128] * Starting control server on unix:///tmp/sq-oeiwj4wt/control.sock
+[128] - Worker 0 (PID: 134) booted in 0.0s, phase: 0
+[128] - Worker 1 (PID: 139) booted in 0.0s, phase: 0
+[128] - Gracefully shutting down workers...
+[128] === puma shutdown: 2026-12-12 01:22:40 +0000 ===
+[128] - Goodbye!
+[128] - Gracefully shutting down workers...
+[128] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:23]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+bin/rails test test/shutdown_test.rb:8
+
+
+
+Finished in 13.213459s, 0.0757 runs/s, 0.0757 assertions/s.
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+
