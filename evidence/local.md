@@ -1,0 +1,16 @@
+# macOS shutdown attempts
+
+macOS 27.2.1 arm64, Ruby 4.0.7, Bundler 4.0.23, Rails 8.1.4.1, Solid Queue 1.7.2 and sqlite3 2.10.2. Each attempt installed a separate Puma gem, selected it through Bundler, booted a fresh cluster, completed a job, then requested a control-socket stop. All attempts resolved the same non-Puma dependencies. The [recorded output](macos.log) includes the job PID, supervisor, shutdown hook, survivors and Minitest result. Local account and temporary install paths are normalized.
+
+The three release archives came directly from RubyGems, with SHA-256 checked against its platform=ruby version API. The other gems were built with the original puma.gemspec from the indicated upstream checkout. Each packaged-file digest covers the relative names and SHA-256 of every file in the gem so builds with different archive timestamps can also be compared. The producer demo omits upstream GitHub automation and preserves the complete three-file patch. Both sides of #4001 call themselves Puma 8.0.2.
+
+| Puma input | Upstream revision | After stop | Original .gem SHA-256 | Packaged file digest |
+|---|---|---|---|---|
+| release-8.0.3 | [`10f84dbd`](https://github.com/puma/puma/commit/10f84dbdcf296509316f1cdb874c34370d7f20ac) | 0.685s clean exit | `6383a60bbc3d9495b2e453d93e60cefa817f7e854a302a5013f31fd9f514a5f3` | `2a2be65ca20dc700e62239275c078a9e2c39077022be7bf3f4f27dae98359de2` |
+| release-8.1.0 | [`df5dc1af`](https://github.com/puma/puma/commit/df5dc1af4f099ab6df3591d636775676a319e2f9) | 10.242s master and queue still live | `86337ed8a60eb3f246c287b7ffd7cbb81dee5a2408b745e2c33e77760b7c2ac7` | `d25fbeb41157e766eb97fcdf9923d78b09b241774f316ced2c3dd46309ab0fea` |
+| release-8.1.1 | [`3d59ad73`](https://github.com/puma/puma/commit/3d59ad73592f5633a8d9af1105013cdafa8c1cc6) | 1.066s clean exit | `24800758cf064ecc19d056301b6946f628d77ea14653d485fa17ff6a6331555c` | `c5f0af9f989f6eb56e3aaa76982dd42a9cb2af7fc014ad275ae94de12a7e9b27` |
+| 9ca276f | [`9ca276fc`](https://github.com/puma/puma/commit/9ca276fcce8a4e2eee523952debbdbd5f07feac1) | 0.571s clean exit | `b5ad646dd7fcd58e97e7d5e491ed0ebb77524eb57e4cd9fb995f67eaa20ece3c` | `0412cb446cde399a1173a8aff70d86fa52da002a64689e2a3137963e39bf87fa` |
+| aef8922 | [`aef89221`](https://github.com/puma/puma/commit/aef89221e4d729c3133c723844382331ba3bbbd9) | 10.026s master and queue still live | `d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170` | `e35cb7590677ca1561c333151758ccd57e5b2311bbca93f293272e1aebba377c` |
+| aef8922-repeat | [`aef89221`](https://github.com/puma/puma/commit/aef89221e4d729c3133c723844382331ba3bbbd9) | 10.043s master and queue still live | `d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170` | `e35cb7590677ca1561c333151758ccd57e5b2311bbca93f293272e1aebba377c` |
+| 02dc37e | [`02dc37ee`](https://github.com/puma/puma/commit/02dc37eeedbf9df2ac899d44fd154dcae72c0f57) | 10.223s master and queue still live | `b7d3935d6cd8e51181c3847a3aeddc18ae6f62f220b4ea9fb80f81ef9855686e` | `a35dd0dfcfe66c4194c822398250815af640a7148e17d9aa0796a2b93347a829` |
+| f1b226c | [`f1b226c1`](https://github.com/puma/puma/commit/f1b226c1e497c5a6b949eb73e2c365449c2ef6c9) | 0.623s clean exit | `ce786b8260d1f33eb2c9ba45ee15f6e52be99a7a595032ec4a12ce9dbb0261dd` | `bf175b51c49d04c8c5a61d1d1cc0ec4a0851a67167832f3e0400b273e189bc50` |

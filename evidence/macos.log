@@ -1,0 +1,453 @@
+release-8.0.3 | upstream 10f84dbdcf296509316f1cdb874c34370d7f20ac
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.3
+1 gem installed
+Resolving dependencies...
+Using puma 8.0.3 (was 8.0.2) from source at `/tmp/puma-gem-20261211-34132-nnf9ii/gems/puma-8.0.3` and installing its executables
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.0.3 sha256=6383a60bbc3d9495b2e453d93e60cefa817f7e854a302a5013f31fd9f514a5f3 installed=6383a60bbc3d9495b2e453d93e60cefa817f7e854a302a5013f31fd9f514a5f3
+Run options: --seed 47488
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.0.3 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-34132-nnf9ii/gems/puma-8.0.3
+SOURCE lib/puma/launcher.rb 0e1cdff10c43e487399e22feb8d07836808bf7d856312f21c5be39773ffc708f
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=cbcb8094-9610-49ec-a694-f2d066225384 master=34462 supervisor=34470 job_worker=34474
+Command stop sent success
+ 
+STOP elapsed=0.685s exit=0 after_stopped=True remaining={}
+[34462] Puma starting in cluster mode...
+[34462] * Puma version: 8.0.3 ("Into the Arena")
+[34462] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[34462] *  Min threads: 1
+[34462] *  Max threads: 1
+[34462] *  Environment: test
+[34462] *   Master PID: 34462
+[34462] *      Workers: 2
+[34462] *     Restarts: (✔) hot (✖) phased (✖) refork
+[34462] * Preloading application
+[34462] * Listening on http://127.0.0.1:64081
+[34462] Use Ctrl-C to stop
+[34462] * Starting control server on unix:///tmp/sq-3jt5bs1q/control.sock
+[34462] - Worker 0 (PID: 34468) booted in 0.0s, phase: 0
+[34462] - Worker 1 (PID: 34469) booted in 0.0s, phase: 0
+[34462] - Gracefully shutting down workers...
+[34462] Stopping Solid Queue...
+[34462] === puma shutdown: 2026-12-11 21:16:50 -0400 ===
+[34462] - Goodbye!
+
+SHUTDOWN_RESULT=clean
+.
+
+Finished in 5.072535s, 0.1971 runs/s, 0.1971 assertions/s.
+
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips
+
+release-8.1.0 | upstream df5dc1af4f099ab6df3591d636775676a319e2f9
+Building native extensions. This could take a while...
+Successfully installed puma-8.1.0
+1 gem installed
+Resolving dependencies...
+Using puma 8.1.0 (was 8.0.2) from source at `/tmp/puma-gem-20261211-34499-n88i3i/gems/puma-8.1.0` and installing its executables
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.1.0 sha256=86337ed8a60eb3f246c287b7ffd7cbb81dee5a2408b745e2c33e77760b7c2ac7 installed=86337ed8a60eb3f246c287b7ffd7cbb81dee5a2408b745e2c33e77760b7c2ac7
+Run options: --seed 50552
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.1.0 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-34499-n88i3i/gems/puma-8.1.0
+SOURCE lib/puma/launcher.rb 291739db0220a43d6c586b99f8b1cd7b56fb7e20106f919b646a9115b636c57b
+SOURCE lib/puma/cluster.rb 55f595ebc95bf96962886f1e871c2607a81aa0a23026937f25e510cfce47809a
+JOB id=0619dc84-1519-481b-8d3d-b697991d3fef master=34872 supervisor=34915 job_worker=34920
+Command stop sent success
+ 
+STOP elapsed=10.242s exit=None after_stopped=False remaining={34872: (34824, 'puma 8.1.0 (tcp://127.0.0.1:0) [consumer]      '), 34915: (34872, 'solid-queue-fork-supervisor(1.7.2): supervising 34919, 34920      '), 34919: (34915, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds      '), 34920: (34915, 'solid-queue-worker(1.7.2): waiting for jobs in *      ')}
+[34872] Puma starting in cluster mode...
+[34872] * Puma version: 8.1.0 ("Puma Psychosis")
+[34872] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[34872] *  Min threads: 1
+[34872] *  Max threads: 1
+[34872] *  Environment: test
+[34872] *   Master PID: 34872
+[34872] *      Workers: 2
+[34872] *     Restarts: (✔) hot (✖) phased (✖) refork
+[34872] * Preloading application
+[34872] * Listening on http://127.0.0.1:64086
+[34872] Use Ctrl-C to stop
+[34872] * Starting control server on unix:///tmp/sq-yqh_rmxx/control.sock
+[34872] - Worker 0 (PID: 34913) booted in 0.01s, phase: 0
+[34872] - Worker 1 (PID: 34914) booted in 0.0s, phase: 0
+[34872] - Gracefully shutting down workers...
+[34872] === puma shutdown: 2026-12-11 21:17:25 -0400 ===
+[34872] - Goodbye!
+[34872] - Gracefully shutting down workers...
+[34872] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Finished in 22.255682s, 0.0449 runs/s, 0.0449 assertions/s.
+
+  1) Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:20]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+rake aborted!
+Command failed with status (1)
+/Users/USER/.local/share/mise/installs/ruby/4.0.7/bin/bundle:36:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+
+release-8.1.1 | upstream 3d59ad73592f5633a8d9af1105013cdafa8c1cc6
+Building native extensions. This could take a while...
+Successfully installed puma-8.1.1
+1 gem installed
+Resolving dependencies...
+Using puma 8.1.1 (was 8.0.2) from source at `/tmp/puma-gem-20261211-35097-llddop/gems/puma-8.1.1` and installing its executables
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.1.1 sha256=24800758cf064ecc19d056301b6946f628d77ea14653d485fa17ff6a6331555c installed=24800758cf064ecc19d056301b6946f628d77ea14653d485fa17ff6a6331555c
+Run options: --seed 32342
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.1.1 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-35097-llddop/gems/puma-8.1.1
+SOURCE lib/puma/launcher.rb 291739db0220a43d6c586b99f8b1cd7b56fb7e20106f919b646a9115b636c57b
+SOURCE lib/puma/cluster.rb 36b0919c477b7ec28de041fd3f02f3ae62956cea7c15df3fb2f63f874697d77e
+JOB id=561ea8ec-4f13-4ab6-9167-5b19e64f4e8b master=35506 supervisor=35525 job_worker=35537
+Command stop sent success
+ 
+STOP elapsed=1.066s exit=0 after_stopped=True remaining={}
+[35506] Puma starting in cluster mode...
+[35506] * Puma version: 8.1.1 ("Puma Psychosis")
+[35506] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[35506] *  Min threads: 1
+[35506] *  Max threads: 1
+[35506] *  Environment: test
+[35506] *   Master PID: 35506
+[35506] *      Workers: 2
+[35506] *     Restarts: (✔) hot (✖) phased (✖) refork
+[35506] * Preloading application
+[35506] * Listening on http://127.0.0.1:64107
+[35506] Use Ctrl-C to stop
+[35506] * Starting control server on unix:///tmp/sq-49tmirxq/control.sock
+[35506] - Worker 0 (PID: 35523) booted in 0.01s, phase: 0
+[35506] - Worker 1 (PID: 35524) booted in 0.01s, phase: 0
+[35506] - Gracefully shutting down workers...
+[35506] Stopping Solid Queue...
+[35506] === puma shutdown: 2026-12-11 21:17:55 -0400 ===
+[35506] - Goodbye!
+
+SHUTDOWN_RESULT=clean
+.
+
+Finished in 11.714699s, 0.0854 runs/s, 0.0854 assertions/s.
+
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips
+
+9ca276f | upstream 9ca276fcce8a4e2eee523952debbdbd5f07feac1
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+Resolving dependencies...
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.0.2 sha256=b5ad646dd7fcd58e97e7d5e491ed0ebb77524eb57e4cd9fb995f67eaa20ece3c installed=b5ad646dd7fcd58e97e7d5e491ed0ebb77524eb57e4cd9fb995f67eaa20ece3c
+Run options: --seed 49775
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-33221-owdt7i/gems/puma-8.0.2
+SOURCE lib/puma/launcher.rb 9daa83bf42c106dcfeaa4e26883b83a5587f466162a06c35d7b866a016e836c4
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=112984af-fd00-4af1-ae65-cf2835539d3b master=33542 supervisor=33551 job_worker=33555
+Command stop sent success
+ 
+STOP elapsed=0.571s exit=0 after_stopped=True remaining={}
+[33542] Puma starting in cluster mode...
+[33542] * Puma version: 8.0.2 ("Into the Arena")
+[33542] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[33542] *  Min threads: 1
+[33542] *  Max threads: 1
+[33542] *  Environment: test
+[33542] *   Master PID: 33542
+[33542] *      Workers: 2
+[33542] *     Restarts: (✔) hot (✖) phased (✖) refork
+[33542] * Preloading application
+[33542] * Listening on http://127.0.0.1:64052
+[33542] Use Ctrl-C to stop
+[33542] * Starting control server on unix:///tmp/sq-1rhcqnfn/control.sock
+[33542] - Worker 0 (PID: 33549) booted in 0.0s, phase: 0
+[33542] - Worker 1 (PID: 33550) booted in 0.0s, phase: 0
+[33542] - Gracefully shutting down workers...
+[33542] Stopping Solid Queue...
+[33542] === puma shutdown: 2026-12-11 21:16:13 -0400 ===
+[33542] - Goodbye!
+
+SHUTDOWN_RESULT=clean
+.
+
+Finished in 5.098730s, 0.1961 runs/s, 0.1961 assertions/s.
+
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips
+
+aef8922 | upstream aef89221e4d729c3133c723844382331ba3bbbd9
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+Resolving dependencies...
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.0.2 sha256=d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170 installed=d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170
+Run options: --seed 59074
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-33577-ne3h1e/gems/puma-8.0.2
+SOURCE lib/puma/launcher.rb 70bb2bcc0c362501fe447302bf57b588b8222e758058019998e04bf9791967c7
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=a3ea84bf-1ef5-44b4-94ae-ec53dc9a0ee9 master=33954 supervisor=33970 job_worker=33973
+Command stop sent success
+ 
+STOP elapsed=10.026s exit=None after_stopped=False remaining={33954: (33903, 'puma 8.0.2 (tcp://127.0.0.1:0) [consumer]      '), 33970: (33954, 'solid-queue-fork-supervisor(1.7.2): supervising 33972, 33973      '), 33972: (33970, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds      '), 33973: (33970, 'solid-queue-worker(1.7.2): waiting for jobs in *      ')}
+[33954] Puma starting in cluster mode...
+[33954] * Puma version: 8.0.2 ("Into the Arena")
+[33954] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[33954] *  Min threads: 1
+[33954] *  Max threads: 1
+[33954] *  Environment: test
+[33954] *   Master PID: 33954
+[33954] *      Workers: 2
+[33954] *     Restarts: (✔) hot (✖) phased (✖) refork
+[33954] * Preloading application
+[33954] * Listening on http://127.0.0.1:64071
+[33954] Use Ctrl-C to stop
+[33954] * Starting control server on unix:///tmp/sq-vve6ahkt/control.sock
+[33954] - Worker 0 (PID: 33968) booted in 0.0s, phase: 0
+[33954] - Worker 1 (PID: 33969) booted in 0.0s, phase: 0
+[33954] - Gracefully shutting down workers...
+[33954] === puma shutdown: 2026-12-11 21:16:38 -0400 ===
+[33954] - Goodbye!
+[33954] - Gracefully shutting down workers...
+[33954] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Finished in 15.719656s, 0.0636 runs/s, 0.0636 assertions/s.
+
+  1) Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:20]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+rake aborted!
+Command failed with status (1)
+/Users/USER/.local/share/mise/installs/ruby/4.0.7/bin/bundle:36:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+
+aef8922-repeat | upstream aef89221e4d729c3133c723844382331ba3bbbd9
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+Resolving dependencies...
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.0.2 sha256=d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170 installed=d30377bc039f342e48ffbcec542b0653e4e3c782c38dc547ea9ea96654148170
+Run options: --seed 14288
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.0.2 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-36705-ivcrkv/gems/puma-8.0.2
+PUMA_PAYLOAD files=96 sha256=e35cb7590677ca1561c333151758ccd57e5b2311bbca93f293272e1aebba377c
+SOURCE lib/puma/launcher.rb 70bb2bcc0c362501fe447302bf57b588b8222e758058019998e04bf9791967c7
+SOURCE lib/puma/cluster.rb 368ca982c46e6fe2f57ec3b9fbad8121947a438a5f316fbd5033f26b55f73d99
+JOB id=28532407-c3cf-4ef6-9853-a7f4dbaa52ed master=37105 supervisor=37138 job_worker=37143
+Command stop sent success
+ 
+STOP elapsed=10.043s exit=None after_stopped=False remaining={37105: (37069, 'puma 8.0.2 (tcp://127.0.0.1:0) [consumer]      '), 37138: (37105, 'solid-queue-fork-supervisor(1.7.2): supervising 37142, 37143      '), 37142: (37138, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds      '), 37143: (37138, 'solid-queue-worker(1.7.2): waiting for jobs in *      ')}
+[37105] Puma starting in cluster mode...
+[37105] * Puma version: 8.0.2 ("Into the Arena")
+[37105] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[37105] *  Min threads: 1
+[37105] *  Max threads: 1
+[37105] *  Environment: test
+[37105] *   Master PID: 37105
+[37105] *      Workers: 2
+[37105] *     Restarts: (✔) hot (✖) phased (✖) refork
+[37105] * Preloading application
+[37105] * Listening on http://127.0.0.1:64192
+[37105] Use Ctrl-C to stop
+[37105] * Starting control server on unix:///tmp/sq-lmnea_og/control.sock
+[37105] - Worker 0 (PID: 37135) booted in 0.0s, phase: 0
+[37105] - Worker 1 (PID: 37136) booted in 0.0s, phase: 0
+[37105] - Gracefully shutting down workers...
+[37105] === puma shutdown: 2026-12-11 21:19:41 -0400 ===
+[37105] - Goodbye!
+[37105] - Gracefully shutting down workers...
+[37105] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Finished in 19.060277s, 0.0525 runs/s, 0.0525 assertions/s.
+
+  1) Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:23]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+rake aborted!
+Command failed with status (1)
+/Users/USER/.local/share/mise/installs/ruby/4.0.7/bin/bundle:36:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+
+02dc37e | upstream 02dc37eeedbf9df2ac899d44fd154dcae72c0f57
+Building native extensions. This could take a while...
+Successfully installed puma-8.1.0
+1 gem installed
+Resolving dependencies...
+Using puma 8.1.0 (was 8.0.2) from source at `/tmp/puma-gem-20261211-35569-rvlrmu/gems/puma-8.1.0` and installing its executables
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.1.0 sha256=b7d3935d6cd8e51181c3847a3aeddc18ae6f62f220b4ea9fb80f81ef9855686e installed=b7d3935d6cd8e51181c3847a3aeddc18ae6f62f220b4ea9fb80f81ef9855686e
+Run options: --seed 37312
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.1.0 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-35569-rvlrmu/gems/puma-8.1.0
+SOURCE lib/puma/launcher.rb 291739db0220a43d6c586b99f8b1cd7b56fb7e20106f919b646a9115b636c57b
+SOURCE lib/puma/cluster.rb 55f595ebc95bf96962886f1e871c2607a81aa0a23026937f25e510cfce47809a
+JOB id=d8a62892-581d-42a6-8dc2-855e1ed72d18 master=35977 supervisor=35996 job_worker=36001
+Command stop sent success
+ 
+STOP elapsed=10.223s exit=None after_stopped=False remaining={35977: (35949, 'puma 8.1.0 (tcp://127.0.0.1:0) [consumer]      '), 35996: (35977, 'solid-queue-fork-supervisor(1.7.2): supervising 36000, 36001      '), 36000: (35996, 'solid-queue-dispatcher(1.7.2): dispatching every 0.1 seconds      '), 36001: (35996, 'solid-queue-worker(1.7.2): waiting for jobs in *      ')}
+[35977] Puma starting in cluster mode...
+[35977] * Puma version: 8.1.0 ("Puma Psychosis")
+[35977] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[35977] *  Min threads: 1
+[35977] *  Max threads: 1
+[35977] *  Environment: test
+[35977] *   Master PID: 35977
+[35977] *      Workers: 2
+[35977] *     Restarts: (✔) hot (✖) phased (✖) refork
+[35977] * Preloading application
+[35977] * Listening on http://127.0.0.1:64127
+[35977] Use Ctrl-C to stop
+[35977] * Starting control server on unix:///tmp/sq-d_ftlxst/control.sock
+[35977] - Worker 0 (PID: 35994) booted in 0.01s, phase: 0
+[35977] - Worker 1 (PID: 35995) booted in 0.0s, phase: 0
+[35977] - Gracefully shutting down workers...
+[35977] === puma shutdown: 2026-12-11 21:18:33 -0400 ===
+[35977] - Goodbye!
+[35977] - Gracefully shutting down workers...
+[35977] Stopping Solid Queue...
+
+SHUTDOWN_RESULT=master_and_plugin_still_running
+F
+
+Finished in 20.813690s, 0.0480 runs/s, 0.0480 assertions/s.
+
+  1) Failure:
+ShutdownTest#test_cluster_and_queue_stop_cleanly [test/shutdown_test.rb:20]:
+Puma master and Solid Queue still running 10 seconds after acknowledged stop.
+--- expected
++++ actual
+@@ -1 +1 @@
+-"clean"
++"master_and_plugin_still_running"
+
+
+1 runs, 1 assertions, 1 failures, 0 errors, 0 skips
+rake aborted!
+Command failed with status (1)
+/Users/USER/.local/share/mise/installs/ruby/4.0.7/bin/bundle:36:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+
+f1b226c | upstream f1b226c1e497c5a6b949eb73e2c365449c2ef6c9
+Building native extensions. This could take a while...
+Successfully installed puma-8.1.0
+1 gem installed
+Resolving dependencies...
+Using puma 8.1.0 (was 8.0.2) from source at `/tmp/puma-gem-20261211-36150-osh92o/gems/puma-8.1.0` and installing its executables
+Bundle complete! 6 Gemfile dependencies, 71 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+NON_TARGET_SPECS ed372b90c073b55fa1b17a155f309bc2f919082d3cb86f3640633c6e2ec067f9 action_text-trix-2.1.21 actioncable-8.1.4.1 actionmailbox-8.1.4.1 actionmailer-8.1.4.1 actionpack-8.1.4.1 actiontext-8.1.4.1 actionview-8.1.4.1 activejob-8.1.4.1 activemodel-8.1.4.1 activerecord-8.1.4.1 activestorage-8.1.4.1 activesupport-8.1.4.1 base64-0.3.0 bigdecimal-4.1.3 builder-3.3.0 bundler-4.0.23 concurrent-ruby-1.3.8 connection_pool-3.0.3 crass-1.0.9 date-3.7.0 drb-2.3.0 erb-6.1.0 erubi-1.13.1 et-orbi-1.4.2 fugit-1.14.0 globalid-1.5.0 i18n-1.15.2 io-console-0.9.6 irb-1.19.0 json-3.3.0 logger-1.7.0 loofah-2.25.3 mail-2.9.1 marcel-1.2.1 mini_mime-1.1.5 minitest-5.27.0 net-imap-0.6.9 net-pop-0.1.2 net-protocol-0.4.0 net-smtp-0.5.2 nio4r-2.7.5 nokogiri-1.19.7-arm64-darwin pp-0.6.4 prettyprint-0.2.1 prism-2.3.0-arm64-darwin raabro-1.5.0 racc-1.8.1 rack-3.2.9 rack-session-2.1.2 rack-test-2.3.0 rackup-2.3.1 rails-8.1.4.1 rails-dom-testing-2.3.0 rails-html-sanitizer-1.7.2 railties-8.1.4.1 rake-13.4.2 rbs-4.3.0 rdoc-8.1.0 reline-0.7.0 securerandom-0.4.1 solid_queue-1.7.2 sqlite3-2.10.2-arm64-darwin thor-1.5.0 timeout-0.6.1 tsort-0.2.0 tzinfo-2.0.6 uri-1.1.3 useragent-0.16.11 websocket-driver-0.9.2 websocket-extensions-0.3.0 zeitwerk-2.8.3
+ARCHIVE puma-8.1.0 sha256=ce786b8260d1f33eb2c9ba45ee15f6e52be99a7a595032ec4a12ce9dbb0261dd installed=ce786b8260d1f33eb2c9ba45ee15f6e52be99a7a595032ec4a12ce9dbb0261dd
+Run options: --seed 9269
+
+# Running:
+
+RUNTIME ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23] Puma=8.1.0 Rails=8.1.4.1 SolidQueue=1.7.2 sqlite3=2.10.2
+PUMA_PATH /tmp/puma-gem-20261211-36150-osh92o/gems/puma-8.1.0
+SOURCE lib/puma/launcher.rb 291739db0220a43d6c586b99f8b1cd7b56fb7e20106f919b646a9115b636c57b
+SOURCE lib/puma/cluster.rb 36b0919c477b7ec28de041fd3f02f3ae62956cea7c15df3fb2f63f874697d77e
+JOB id=c531b0c4-6ce9-4cb8-9636-c23c9b4736da master=36514 supervisor=36533 job_worker=36538
+Command stop sent success
+ 
+STOP elapsed=0.623s exit=0 after_stopped=True remaining={}
+[36514] Puma starting in cluster mode...
+[36514] * Puma version: 8.1.0 ("Puma Psychosis")
+[36514] * Ruby version: ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]
+[36514] *  Min threads: 1
+[36514] *  Max threads: 1
+[36514] *  Environment: test
+[36514] *   Master PID: 36514
+[36514] *      Workers: 2
+[36514] *     Restarts: (✔) hot (✖) phased (✖) refork
+[36514] * Preloading application
+[36514] * Listening on http://127.0.0.1:64151
+[36514] Use Ctrl-C to stop
+[36514] * Starting control server on unix:///tmp/sq-2qsumwdq/control.sock
+[36514] - Worker 0 (PID: 36531) booted in 0.0s, phase: 0
+[36514] - Worker 1 (PID: 36532) booted in 0.0s, phase: 0
+[36514] - Gracefully shutting down workers...
+[36514] Stopping Solid Queue...
+[36514] === puma shutdown: 2026-12-11 21:18:49 -0400 ===
+[36514] - Goodbye!
+
+SHUTDOWN_RESULT=clean
+.
+
+Finished in 6.088041s, 0.1643 runs/s, 0.1643 assertions/s.
+
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips
