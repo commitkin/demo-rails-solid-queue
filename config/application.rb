@@ -17,3 +17,8 @@ end
 
 QueueDemo.initialize!
 
+SolidQueue.on_start do |supervisor|
+  raise "expected fork mode" unless supervisor.mode.fork?
+  File.write(File.join(ENV.fetch("DEMO_TMP"), "supervisor"), Process.pid.to_s)
+end
+

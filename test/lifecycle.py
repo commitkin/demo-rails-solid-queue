@@ -49,8 +49,9 @@ def attempt(tmp):
             raise RuntimeError("boot/job readiness timed out before stop")
         before = processes(master.pid)
         worker = int(record[1])
-        supervisor = before[worker][0]
-        if before[supervisor][0] != master.pid or "solid-queue" not in before[supervisor][1]:
+        supervisor = int((tmp / "supervisor").read_text())
+        if (master.pid not in before or supervisor not in before or worker not in before
+                or before[worker][0] != supervisor or before[supervisor][0] != master.pid):
             raise RuntimeError("job process is outside the forked Solid Queue supervisor")
         print(f"JOB id={record[0]} master={master.pid} supervisor={supervisor} job_worker={worker}", flush=True)
         control = subprocess.run(["bundle", "exec", "pumactl", "-S", str(tmp / "puma.state"), "stop"],
@@ -71,7 +72,9 @@ def attempt(tmp):
         print(f"STOP elapsed={elapsed:.3f}s exit={status} after_stopped={hook_ran} remaining={remaining}", flush=True)
         if status == 0 and hook_ran and not remaining and elapsed < STOP_SECONDS:
             return "clean"
-        if status is None and supervisor in remaining and worker in remaining and not hook_ran:
+        if (status is None and master.pid in remaining and supervisor in remaining and worker in remaining
+                and remaining[worker][0] == supervisor and remaining[supervisor][0] == master.pid
+                and not hook.exists()):
             return "master_and_plugin_still_running"
         raise RuntimeError("unexpected shutdown outcome, see STOP evidence")
     finally:
